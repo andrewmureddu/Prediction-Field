@@ -1,9 +1,10 @@
 # 04 — Synthesis: the theory as it stands
 
-> **RECOVERY NOTE (2026-11-28): PARTIAL FILE.** Only the opening paragraphs and the
-> section from the observational wishlist (item 2 onward) through "What would most
-> embarrass the program" survived. The middle sections (the full derived-skeleton
-> exposition, the F1–F9 consolidation, wishlist item 1) are lost. See `RECOVERY.md`.
+> **RECOVERY NOTE (2026-11-28):** the sections through the empirical wishlist are restored
+> verbatim from the "Pick it back up" session transcript (session_01Sew5k1ZMx7TSQBxKpy8hQp),
+> which read the original file and made every edit through session 20. The scoreboard
+> (session-21 version), the post-session-21 paragraph and the closing section are kept from
+> the session-21–24 rebuild, which holds their later state.
 
 **Status: consolidation of sessions 1–8 (2026-07-23). Everything here is toy-model + derivation level unless marked; no real-world data has been touched yet — that is the program's standing debt.**
 
@@ -13,8 +14,41 @@ Prediction is a real dynamical state with lawful behavior between measurements. 
 
 **The exact skeleton (derived — F5).** For an ideal Bayesian predictor with measurement withheld, the field is frozen in target-time coordinates: `∂φ/∂t = ∂φ/∂τ`, exactly. Aging and expiry are coordinate geometry, not psychology. Every other dynamical term measures a specific *departure from ideality*:
 
-*[RECOVERY GAP — intervening sections lost]*
+| term | meaning | status |
+|------|---------|--------|
+| aging advection | time passes; horizons approach | DERIVED (F5) |
+| expiry at τ=0 | the anticipated moment arrives | DERIVED (F5); distinct from measurement (F1) |
+| D(τ) diffusion | informational leakage (forgetting, computation noise) | DERIVED for estimate-noise: `(γ/2)e^{−2θτ}`, *decreasing* with horizon in mean-reverting worlds — v0's increasing posit REFUTED |
+| λ decay, m(τ)<1 | commitment withdrawal, partial commitment | DERIVED as congestion price of a maintenance budget (F8, theory/05); uniform λ ⇔ value-blind attention policy |
+| G generation | model-driven anticipation renewal | postulate (unproblematic; any generative model supplies it) |
+| sign of ψ | direction of optimally prepared action (derivation valence made concrete) | DERIVED as construction (F9, theory/06); vector/phase-valued in general, |ψ|² = preparation value |
 
+**Measurement is one coupling among several (H4).** The three candidate measurement operators (projection / damping / re-anchoring) leave separable fingerprints in (Δmass, Δcenter) space — exp002 — so how measurement couples to the field is an empirical question, not a modeling convention. Meanwhile the field loses commitment through **four channels**, only one of which involves the world's outcome:
+
+1. **Decay** (λ): internal withdrawal — postulated.
+2. **Expiry** (τ=0 flux): the moment arrives, measured or not — derived; additive with decay to <1% (exp001b).
+3. **Measurement**: conditioning/damping/re-anchoring — separable operators (exp002).
+4. **Conflict exposure** (F6): observing an incompatibly-derived prediction cancels commitment — sign-conditional, graph-gated, social.
+
+**Population structure is observation-graph topology (F2, F3, F6).** With no measurement anywhere: dense mutual observation of *compatible* predictions → consensus (F2, exactly mass-neutral in exp005's control); sparse observation → stable pluralism, robust far from disconnection (F3 — collapse is the dense-graph special case); dense observation of *incompatible* predictions → mutual commitment destruction, down to 0.465 of baseline at full observation (F6). One variable — who observes whose predictions — organizes consensus, pluralism, and silencing. Neither interaction tuning (exp003, exp003b) nor generation anchoring (exp003c control) can substitute for it.
+
+## Coherence check (done during this consolidation)
+
+- F1/F5 (expiry) and F6 (conflict sink) are independent loss channels and compose additively in the mass budget — no tension.
+- F4's noise-robustness and F6's collapse are consistent: F6 operates through *coupling*, not through noise; both respect sign-conditionality.
+- One genuine tension to flag: **F3 and F6 pull opposite directions on the value of sparse graphs.** F3 says sparsity preserves pluralism of content; F6 says sparsity preserves ability to commit. Both are "sparsity protects" — but F2 says density is how consensus (and presumably error-correction, once measurement enters) happens. The model currently has *no benefit to density* because no population experiment has included measurement. This is a real gap, not an inconsistency: **the tradeoff between social coherence and commitment preservation under measurement is unmodeled.** Logged as OP5.
+
+## Open problems
+
+- **OP3 — resource theory of commitment. ANSWERED at the minimal level (theory/05 + exp008 → F8):** λ derives as the congestion shadow price of a hard maintenance budget (0 below capacity; root of `g(1−e^{−λτ_max})/λ = B` above), m(τ) is the same congestion seen as a profile, and the profile's shape reads out the attention policy (value-blind ⇔ uniform λ). A binding budget turns the F6 conflict sink into exact reallocation — so observed net silencing requires either underload or capacity-consuming conflict. Remaining: what B is physically; soft-budget version; whether conflict consumes capacity.
+- **OP4 — origin of sign. ANSWERED at the construction level (theory/06 + exp010 → F9):** sign is the direction of optimally prepared action. Under quadratic execution loss the optimal preparation is the action-valued amplitude ψ = Σ w̃_z a(z,·); superposition linearity is the conditional-mean identity; readiness cancels iff explanations imply opposing actions; ΔEU = |ψ|² (the natural field intensity is derived, not conventional). Operational sign for data: opposed implied actions — e.g. trade direction; probability disagreement in a shared frame is not sign (exp009's refuted bridge). Remaining: deriving a(z,x) opposition from generative structure; non-quadratic losses.
+- **OP5 — density's upside. ANSWERED (exp007 → F7):** density buys error-correction — free among the compatible (mass exactly conserved), attenuated and taxed across a sign barrier. The population picture is two-sided: observation density carries both correction and destruction, split by compatibility. Provisional extra: the conflict tax turns on before the correction benefit (needs a finer sweep).
+
+## Empirical test wishlist (the external-validity debt)
+
+Ranked by discriminating power per unit effort:
+
+1. **F6 signature — conflict silences rather than compromises. TESTED (exp009, GJP teams): NOT SUPPORTED under the naive bridge.** 158,818 distance-matched exposure events: revision unchanged, dropout *lower* after opposing exposure — Bayesian-consistent, no silencing. What failed is the bridge (visible opposite-direction forecast = opposite-sign coupling), not the field dynamics; teammates plausibly share derivation context (sign = derivation valence, not p-direction). Retest requires an operational sign definition (OP4, now data-urgent) and a cross-team/adversarial exposure population. **Retested (exp011) with the F9-mandated sign (trade direction) on GJP markets: precise null again** (71k events; CIs exclude effects >1.5 pp). F6's individual-level signature is empirically unsupported in both tested settings. **Decided (exp011b): both remaining escapes failed** — the dose-gating holdout hit was a counterparty-fill artifact (M2), and the position-magnitude test reversed significantly (+0.042: traders *grow* positions after opposed exposure — contrarian reinforcement). **F6 is toy-model-only** by pre-registered decision rule; population-level cancellation stays an untested conjecture, and the reversal is the new empirical lead. **exp012 (model calibration):** in the minimal F9 agent market, economics alone gives exactly zero effect (the market re-equilibrates), so the reversal selects a *repulsive* individual-level coupling χ ≈ −0.005 — differentiation in action space — and bounds any F6-type attraction at ~0 in individuals. Working hypothesis: the individual social term is repulsive; **exp013 confirms its population signature is polarization** — cross-camp exposure feeds both camps' commitment and separation (+7% at full contact at the calibrated χ), while attraction reproduces F6 collapse in the same model. The population picture now has three regimes keyed to the coupling's sign: attraction → consensus/destruction (F2/F6, toy), repulsion → polarization (empirically favored), zero → inert. Camp-level fingerprint for a pre-registered data test: rising commitment *and* separation with cross-camp exposure (vs Bayesian convergence, vs F6 silencing). **Tested (exp014): NOT SUPPORTED** — D_camp = −0.0039 CI [−0.0073, +0.0001]; polarization absent at weekly camp level, lean toward convergence. **Standing assessment of the social sector: no supported real-world content at any tested scale** — attraction is toy-model-only, repulsion failed its first pre-registered camp test, and the event-level reversal (+0.042) remains an unexplained exploratory fact awaiting out-of-sample confirmation. Empirical priority moves to the non-social sector's wishlist (D(τ), expiry, m(τ) profile), which the derivation program (F5/F8/F9) supports independently.
 2. **F1 signature — expiry ≠ measurement.** Forecast maintenance with delayed feedback: commitment decline for predictions whose target date passed *without* resolution vs. matched unresolved predictions with distant targets. Expiry predicts a drop at the target date even with no outcome known.
 3. **F5 signature — D(τ) decreasing in mean-reverting domains. TESTED (exp015): NOT SUPPORTED.** β(revision variance vs τ) is uncorrelated with θ̂ (GJP, 265 questions) or wrong-signed (Metaculus), and ~two orders smaller than the derived −2θ scale; the dominant real pattern — variance *rising* with horizon (early-life settling) — was predicted by neither the derivation nor the news-clock alternative. Bridge caveat: D(τ) is a measurement-withheld quantity and no feedback-free window exists in panel data; the clean test needs controlled feedback withholding.
 4. **exp002 signature — classify the measurement operator.** Before/after distributions around feedback events: projection (mass loss + shift) vs damping (loss, no shift) vs re-anchoring (shift, no loss).

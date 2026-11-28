@@ -26,4 +26,4 @@
 
 Conventions: each experiment gets `expNNN-<slug>.md` here and, if needed, `simulations/expNNN_<slug>.py`. Statuses: PLANNED → RUN → (SUPPORTED | REFUTED | INCONCLUSIVE) recorded in the file.
 
-**Recovery note (2026-11-28):** the original repository was lost. Rows above are restored from the index text; of the experiment files themselves, only 008, 016 and 017 (and their scripts for 016/017) were recoverable from session transcripts. See `RECOVERY.md`.
+**Recovery note (2026-11-28):** the original repository was lost. Rows above are restored from the index text. Experiment files recovered from session transcripts: 007 (partial), 008–015 (with scripts for 008–015 except 007), 016 and 017. Write-ups and scripts for 001–006 remain lost. See `RECOVERY.md`.

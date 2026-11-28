@@ -3,11 +3,11 @@
 Newest entry first. Every session appends one.
 
 > **RECOVERY NOTE (2026-11-28):** the original repository was deleted. This journal was
-> rebuilt from the text visible in the session-21–24 conversation. Entries for sessions
-> 24–18 and 7–2 + bootstrap are verbatim; session 17 is truncated; **sessions 16–9 and the
-> opening of session 8 are missing** (they live in the "Pick it back up" session
-> transcript, session_01Sew5k1ZMx7TSQBxKpy8hQp). Commit hashes cited below refer to the
-> lost history. See `RECOVERY.md`.
+> rebuilt in two passes: sessions 24–18 and 7–2 + bootstrap from the session-21–24
+> conversation; the rest of session 17, sessions 16–9 (including 11b) and all of session 8
+> from the "Pick it back up" session (session_01Sew5k1ZMx7TSQBxKpy8hQp), which wrote them.
+> The journal is now complete. Commit hashes cited below refer to the lost history. See
+> `RECOVERY.md`.
 
 ---
 
@@ -263,18 +263,285 @@ p_out × 5 seeds. Predictions P1–P4 in the script header before running.
   coupling form; the exposure *slope* is the form-robust fingerprint.
 - Metric degeneracy noted: separation ≡ 2·mean|ψ| in symmetric camps.
 
-*[RECOVERY GAP — the remainder of session 17, all of sessions 16 through 9, and the
-opening of session 8 were not visible in the recovering conversation. Known only by
-reference: exp009–exp012 and their verdicts (see experiments/INDEX.md); F6, F7, F9 and M2
-promoted; theory/04 synthesis (sessions 1–8 consolidation) and theory/05 resource theory written;
-the OP4 sign-origin derivation (likely theory/06 — unconfirmed); iqisa data secured in
-session 11b.]*
+**Theory state:** three population regimes keyed to the social coupling's sign — attraction:
+consensus/destruction (F2/F6, toy); repulsion: polarization (empirically favored via
+exp011b→exp012); zero: inert. The camp-level data fingerprint is rising commitment AND
+separation with cross-camp exposure — distinct from both Bayesian convergence and F6
+silencing.
+
+**Next (priority order):**
+1. **Pre-registered camp-level GJP test** of the polarization fingerprint, with the M2 audit
+   plan (event/exposure composition) written into the pre-registration. Needs a power check
+   first (~5–7% effects at calibrated χ).
+2. Out-of-sample confirmation of the individual reversal (GJP year-split).
+3. Magnitude-tracking repulsion variant if data motivates.
+
+*[Recovery note (2026-11-28): the entries from here down to session 8 were restored
+verbatim from the "Pick it back up" session transcript, session_01Sew5k1ZMx7TSQBxKpy8hQp.]*
 
 ---
 
-## 2026-07-23 (session 8, partial)
+## 2026-07-23 (session 16) — exp012: the data wants repulsion, not attraction
 
-*[opening of entry lost]*
+**Done:** exp012 — minimal F9 agent market (belief/confidence heterogeneity, price impact,
+Bayesian social nudge, field coupling χ toward observed action), measured exactly like
+exp011b, to ask which χ the empirical +0.042 reversal selects.
+
+**Found (MIXED, informative):**
+- **P1 refuted in-model:** pure economics (χ=0) gives D ≈ 0 at every impact scale and
+  window — the market re-equilibrates, individual trades leave no persistent signal.
+  The "confident traders buy the dip" selection story does NOT explain the reversal in an
+  equilibrating market.
+- **P2 verified + extension:** D(χ) monotone, zero exactly at χ=0; even χ=+0.002 of F6-type
+  attraction is detectable and wrong-signed. Empirical +0.042 selects **χ ≈ −0.0054 —
+  repulsive**: observers push their prepared action AWAY from observed opposing commitments.
+  Individual-level F6 attraction bounded at ~0.
+- Two integrity catches this session: the sweep's negative-χ arm was silently disabled by a
+  `chi > 0` guard (tell: bit-identical rows; fixed before interpretation), and the P1
+  refutation was diagnosed (equilibration) rather than parameter-tuned away — the amendment
+  is recorded in the script header.
+
+**Program reorientation:** the individual social term in the field's I[ψ] is now
+hypothesized REPULSIVE (differentiation in action space — exp003b's mechanism, resurfacing
+at the individual level where it was never tested). Population implication: polarization
+(mutual reinforcement of opposed camps), not consensus or silencing — a third macroscopic
+signature, distinct from both F2 and F6, and testable in GJP camp aggregates.
+
+**Next (priority order):**
+1. **exp013 — population signature of repulsive coupling:** toy sweep χ<0 in the exp005
+   two-camp geometry; predict exposure-dependent camp separation/commitment growth
+   (polarization), then pre-register the corresponding GJP camp-level test.
+2. Pre-registered out-of-sample confirmation of the reversal itself (split GJP by year).
+3. F5's D(τ) wishlist test (still untouched).
+
+---
+
+## 2026-07-23 (session 15) — exp011b: F6 goes toy-model-only; the data says the opposite
+
+**Done:** exp011b, pre-registered with an explicit decision rule (9cee27b): (P-A) dose-gating
+tested on a genuine holdout — the never-analyzed Lumenogic double-auction files (~86k human
+trades) — and (P-B) commitment measured as |net position| change, a never-examined outcome.
+
+**The audit that mattered (→ M2):** P-A initially HIT (C_retrade −0.039, pooled −0.056).
+Compositional anomaly (opposing:supporting 2.3:1) flagged a mechanical confound: in a double
+auction the next "opposing trade" is often the counterparty FILLING YOUR ORDER, after which
+you mechanically stop trading; bigger fills fake the dose effect. Counterparties are 100%
+identifiable in these files; excluding fills of u's own orders (69% of events!) erased
+everything: pooled −0.0004 CI [−0.015, +0.015]. The hit was an artifact; it also
+retro-explains the exp009/exp011 crossovers. New methodological finding **M2: event-set
+composition audits are mandatory** — pre-registration does not protect against mechanically
+entailed outcomes.
+
+**P-B reversed, significantly:** relative Δ|position| after opposed vs aligned exposure =
+**+0.042 CI [+0.027, +0.056]**, monotone across price-impact bins. Traders don't shrink
+commitment under conflict — they **double down**. Contrarian reinforcement, anti-F6.
+
+**Verdict (per decision rule): F6 is TOY-MODEL-ONLY.** Three pre-registered tests across
+three platforms, using the theory's own sign definition: two precise nulls, one artifact,
+one significant reversal. Findings and synthesis updated. The honest state: the signed-field
+formalism is internally beautiful (F4/F9 derivations stand) but its flagship social
+prediction has no individual-level empirical support, and the one clean empirical pattern
+found points the other way.
+
+**Next (priority order):**
+1. **Theorize the reversal honestly:** can the F9 preparation field produce contrarian
+   reinforcement from selection (strong-prior traders read opposition as mispricing), or
+   does the social coupling term need a sign flip at individual level? Small model first
+   (exp012), then a pre-registered test on independent data (PredictionBook? Metaculus dump).
+2. F5's D(τ) signature (wishlist 3) — independent of the F6 saga, still untouched, and the
+   iqisa Metaculus dump may power it.
+3. Population-level F6 (net-field cancellation in aggregates) — only with a design that
+   survives an M2-style audit plan written in advance.
+
+---
+
+## 2026-07-23 (session 14) — exp011: second null. F6's behavioral shadow is in real trouble.
+
+**Done:** exp011 — the mandated F6 retest with F9's operational sign (trade direction) on GJP
+prediction markets. Design pre-registered and pushed (7248d7a) before results. Primary
+stratum: 122k binary-market trades → 71,248 exposure events, 164 markets, 1,329 users.
+
+**Found (NOT SUPPORTED, precise):** pooled re-trade opp−sup = +0.005, CI [−0.005, +0.015];
+dropout −0.002, CI [−0.010, +0.007]. No silencing after genuinely action-opposed exposure,
+in a non-collaborative context, against an economic incentive gradient that pointed the
+other way. Team-market stratum also null. With this the naive-bridge defense is spent:
+the theory's own sign definition was used and the effect is absent at the 1.5-pp level.
+
+**Twice-seen exploratory pattern (unregistered, flagged both times):** the engagement
+difference reverses with exposure magnitude — opposing engages MORE at small exposures,
+flips to the F6 direction at the largest (Q4: −2.3 pp re-trade, +2.8 pp dropout). Same
+crossover shape as exp009's distance bins. Two datasets, two contexts, same dose-dependent
+flip. This is now the only F6-shaped signal in real data.
+
+**Status change:** F6 real-world content marked UNSUPPORTED (empirical) in findings while
+remaining SUPPORTED (toy-model). Program discipline: two pre-registered nulls outweigh a
+clean toy mechanism; the synthesis reflects it.
+
+**Next (priority order):**
+1. **exp011b — one pre-registered test, three hypotheses:** (a) opposing×magnitude
+   interaction (dose-gating), (b) position-size change as the commitment observable
+   (|ψ| = magnitude, not participation), (c) if both fail, F6 is population-level only —
+   mark it so. This decides F6's empirical fate; run it next.
+2. OP4 depth: derive a(z,x) opposition from generative structure.
+3. F5's D(τ) wishlist test (untouched, and independent of the F6 saga).
+
+---
+
+## 2026-07-23 (session 13) — OP4 answered: sign is the direction of prepared action (F9)
+
+**Done:** theory/06-sign-origin.md (derivation, checked in writing) + exp010 (Monte-Carlo
+check). The move: theory/03 proved sign can't come from inference; F8 already said commitment
+is maintained *preparation*, not probability — and preparation is action-valued, so opposition
+is possible. Under quadratic execution loss the optimal preparation is u*(x) = E[a(z,x)|x]:
+an action-valued amplitude ψ that superposes linearly (conditional-mean identity).
+
+**Found (F9, SUPPORTED derived+verified):**
+- MC-optimized preparation reproduces the two-beam interference law |w·â₁+(1−w)·â₂| at every
+  (θ, w) to ≤0.002, including exact cancellation at opposed/equal-weight, while the
+  probability layer stays flat at 1 (blind by construction).
+- **Born-like corollary:** ΔEU of holding the preparation = |ψ|² exactly (verified ≤0.002).
+  The field's natural intensity is derived, not conventional; conflicted anticipation is
+  worthless in expected utility.
+- F4's midpoint notch reproduces from the micro-model: suppression 0.00/0.29/0.96 at
+  θ=0/π/2/π — sign-conditionality derived, and *partial interference at oblique action
+  angles* is a new prediction (field is naturally vector/phase-valued; exp004 = collinear case).
+- **Operational sign for real data:** opposed implied actions. Cleanest observable: trade
+  direction (long vs short). Probability disagreement within a shared frame is NOT sign —
+  the construction retroactively predicts exp009's null.
+
+**Program state:** every v0 ingredient now has a derivation or construction — advection/expiry
+(F5), D(τ) (F5), λ/m(τ) (F8), sign (F9). G remains an unproblematic postulate. The formalism's
+remaining debts are empirical, not conceptual.
+
+**Next (priority order):**
+1. **exp011 — the mandated retest:** exp009's exposure design on GJP pm_transactions with
+   trade direction as sign (non-collaborative context, action-valued sign observable).
+   Pre-register: opposing-trade exposure → reduced re-trading/participation (F6) vs
+   Bayesian engagement. This is now the program's decisive external test.
+2. Derive a(z,x) opposition from generative-model structure (OP4's remaining depth).
+3. exp009b dose–response with own-extremity stratification (cheap).
+
+---
+
+## 2026-07-23 (session 12) — exp009: first real-data test, and it's a NULL
+
+**Done:** exp009 — the F6 silencing signature (wishlist item 1) tested on GJP team-condition
+data: 983k binary-question forecasts → 158,818 distance-matched exposure events (opposing vs
+supporting teammate forecasts). Design pre-registered in the script header and committed
+(600afba) *before* results were computed. F1 was checked first and is unpowered everywhere:
+GJP has only 5 late-resolution questions with in-gap forecasts; Metaculus closes questions
+to forecasting before resolution, so no in-gap activity exists at all.
+
+**Found (NOT SUPPORTED — recorded as a first-class null):**
+- Revision within 7 d: opposing−supporting = +0.008, CI [−0.008, +0.024]. No silencing.
+- Dropout: −0.015, CI [−0.029, −0.001] — significant, and in the *Bayesian* direction:
+  conflict exposure mildly protected engagement.
+- Movement toward the opposer: not reduced (+0.017, CI includes 0).
+- Unregistered exploratory: within opposing exposures, revision falls monotonically with
+  conflict magnitude (0.369 → 0.302) while supporting stays flat — F6-flavored dose–response,
+  but confounded with own-forecast extremity; follow-up only.
+
+**Interpretation discipline:** what failed is the *bridge hypothesis* (any visible
+opposite-direction forecast = opposite-sign coupling), not the field dynamics. Teammates
+share derivation context; in the model's own terms their disagreements may be same-sign.
+But that defense is only honest if sign gets an operational definition — **OP4 is now
+data-urgent**: without it, F4/F6/F7 have no testable real-world content. Synthesis and
+findings updated accordingly.
+
+**Next (priority order):**
+1. **OP4 — operationalize sign** (derivation valence). Then retest exp009's design on a
+   population without shared derivation context (cross-team GJP? adversarial platforms;
+   GJP pm_transactions offer a non-collaborative context).
+2. Exploratory dose–response with own-extremity stratification (cheap exp009b).
+3. F5's D(τ) signature (wishlist 3) — untouched and testable in principle on iqisa data.
+
+---
+
+## 2026-07-23 (session 11b) — the network blocker was wrong: external data SECURED
+
+**Correction to session 11's blocker note** (user prompted a recheck): direct HTTPS is
+indeed blocked to data hosts, but WebSearch works and **public GitHub repos clone freely**
+(only api.github.com is session-gated). Found and landed `niplav/iqisa` (635 MB): GJP
+~3.9M forecasts, Metaculus ~210k, PredictionBook ~64k — with exactly the fields wishlist
+items 1–2 need (`date_to_close` vs `date_closed`; per-forecast timestamps/users). Details
+and re-clone instructions in `notes/data-sources.md` (data stays out of the repo).
+
+**Feasibility census (GJP yr1):** the F1 late-resolution window exists but is thin — 32
+late questions, gaps mostly 1–3 days, only 2 yr1 questions with ≥20 in-gap forecasts.
+Before designing exp009: census yr2–4 + the Metaculus dump (likely longer lags), and
+assess F6 power (per-user streams + teams + viewtime look promising).
+
+**Next:** exp009 — pre-register the F1 (or F6, whichever the census powers) analysis in
+the script header, then run against iqisa. The external-validity debt is finally payable.
+
+---
+
+## 2026-07-23 (session 11) — OP3 answered: decay is a congestion price (F8)
+
+**Blocker first (important for future sessions):** the top-priority thread — external data, wishlist 1/2 — is **impossible from this execution environment**: the network policy blocks Metaculus, Manifold, Hugging Face, Zenodo, and Dataverse (only GitHub/PyPI/npm pass, and GitHub access is scoped to this repo). The data hunt needs a session run from an environment with open network, or the user fetching a dataset into the repo. Fell back to the next-ranked thread, OP3.
+
+**Done:** theory/05-resource-theory.md (derivation, checked in writing before running) + exp008 (numeric check). Minimal resource model: injection at rate g at the horizon, F5 advection, hard standing-commitment budget B — no decay posited anywhere.
+
+**Found (F8, SUPPORTED derived+verified):**
+- λ derives as a **congestion shadow price**: exactly 0 below capacity, root of `g(1−e^{−λτ_max})/λ = B` above (fits 1–3%, 16-cell sweep; equal-load cells give identical λ; overload limit g/B). v0's uniform λ is now the signature of value-blind proportional attenuation, not a posit.
+- Steady profile `m(τ) = g e^{−λ(τ_max−τ)}`: partial commitment = decay seen in profile. Interpretation slip caught from the figure before write-up: the profile *erodes toward arrival* (value-blind congestion eats the anticipations about to pay off), not "ramps up" as first drafted. Proximity-weighted attenuation (rate Λ/w, w=e^{−ρτ}) reverses this and matches its derived profile to ≤1.3% — **m(τ) shape is an attention-policy readout**, a measurable fingerprint (confidence-by-horizon profiles).
+- **P4 discriminator:** a binding budget converts the F6 conflict sink into *exact reallocation* (mass pinned at B; same cancellation dynamics destroy 74% unbudgeted). So net silencing after conflict exposure ⟂ binding budget — real abstention data must show either underload or capacity-consuming conflict. This sharpens wishlist item 1: portfolio-level activity accounting is the discriminating measurement.
+
+**Program state:** the derivation program is essentially complete at the minimal level — aging/expiry (F5), D(τ) (F5), now λ and m(τ) (F8). Remaining postulates: G (unproblematic) and sign (OP4). M1 flux audit asserted in exp008 (holds to 1e−9).
+
+**Next (priority order):**
+1. **External data (wishlist 1 or 2) — needs open network or a user-supplied dataset in the repo.** F8 adds the portfolio-accounting discriminator and the m(τ)-shape fingerprint to the wishlist's testable signatures.
+2. OP4 — origin of sign; last stipulated ingredient.
+3. exp007b / soft-budget OP3 refinement only if something downstream needs them.
+
+---
+
+## 2026-07-23 (session 10) — exp007: the density tradeoff (OP5 answered, F7)
+
+**Done:** exp007 — first population experiment with measurement. Truth x*=0; witnessed community (4 members re-anchored to truth every 25 steps — mass-neutral operator, so all mass loss is the F6 tax) vs an unwitnessed, opposite-sign, oppositely-biased community reachable only via cross-camp observation. p_out sweep × 3 seeds, same-sign control.
+
+**Found (F7, SUPPORTED):**
+- Same-sign: density is pure benefit — error −52% at full density, mass *exactly* 1.000. Social error-correction among the compatible is free.
+- Conflict: correction crosses the sign barrier (unwitnessed camp error −33%) but is both attenuated (33% vs 52%) and taxed (mass −23%). Being corrected by an incompatible source improves your content while destroying your commitment.
+- Provisional: at p_out=0.15 the tax has started (−9% mass) with zero accuracy gain — tax onset precedes benefit; "occasional hostile exposure" may be the worst regime. One noisy point; flagged, not promoted.
+
+**OP5 closed in the synthesis.** The population story is now two-sided and coherent: observation density is the single channel carrying consensus (F2), correction (F7), and destruction (F6), with compatibility (sign) deciding which you get, and topology (F3) deciding whether pluralism survives.
+
+**Next (priority order):**
+1. **External data (wishlist 1 or 2)** — unchanged as the milestone that matters. F7 adds a third testable pattern: correction-with-disengagement after cross-camp exposure (forecast moves toward accuracy while participation drops).
+2. exp007b — fine p_out sweep to settle tax-before-benefit (only if it becomes load-bearing).
+3. OP3 / OP4 as before.
+
+---
+
+## 2026-07-23 (session 9) — consolidation: theory/04-synthesis.md
+
+**Done:** wrote the synthesis — the theory as it stands after F1–F6: derived skeleton (F5) with a term-by-term status table, the four commitment-loss channels, the observation-graph organization of population phenomena, coherence check across findings, open problems, ranked empirical wishlist. Updated CLAUDE.md and README so future sessions read the synthesis first.
+
+**Yield of the coherence check:**
+- F1/F5/F6 loss channels compose consistently; F4 robustness vs F6 collapse are compatible (coupling ≠ noise).
+- One genuine gap found and logged as **OP5**: the model currently assigns *no benefit to observation density* because no population experiment has included measurement. F2/F3/F6 make sparsity look uniformly protective; the coherence-vs-commitment tradeoff under actual error-correction is unmodeled. This is the most important thing the consolidation surfaced.
+- Honest program summary written into the synthesis: a coherent, partially derived formalism with six internally consistent toy-model findings and **zero external contact**.
+
+**Next (priority order):**
+1. **Empirical wishlist item 1 or 2** — find real forecasting/prediction-market data with (a) exposure-to-disagreement events (F6: silencing vs compromise) or (b) unresolved-target-date passage (F1: expiry drop without resolution). This is the milestone that matters now.
+2. **OP5 — density's upside:** population experiment with measurement included; does error-correction compensate the conflict tax?
+3. OP3 / OP4 (resource theory; sign origin) — foundational, no crisp attack yet.
+
+---
+
+## 2026-07-23 (session 8) — exp005: conflict exposure destroys commitment (F6)
+
+**Done:** exp005 — two opposite-sign communities of 12 anticipating the same outcome region, attraction along observation graphs, p_out sweep × 3 seeds, with κ=0 baseline and same-sign control. Predictions pre-registered in the script header before running.
+
+**Found (F6, SUPPORTED, unusually clean):** commitment mass ratio falls monotonically with cross-community observation density (1.000 → 0.877 → 0.663 → 0.465), while the same-sign control is *exactly* 1.000 at every density — the conflict effect is fully sign-conditional, and graph sparsity fully shields it. New loss channel (the fourth), sharpens F3 (dense observation = consensus among the compatible, mutual destruction between the incompatible), and yields the program's best real-world discriminator so far: signed fields predict cross-camp exposure *silences* forecasts where Bayesian pooling predicts confident compromise.
+
+**Program state:** all founding arcs closed — RQ2/RQ5 (F1), RQ3 (exp002), RQ4 (F2, F3, F6), OP1 (F4), OP2 (F5 + refuted D(τ) posit). Open: OP3 (resource theory — now must also cover the conflict sink), OP4 (sign origin), and the external-validity debt (no real-world data touched yet).
+
+**Next (pick one):**
+1. **Consolidation:** write `theory/04-synthesis.md` — the theory as it stands, findings F1–F6 in one coherent statement, with the empirical-test wishlist. The repo has six findings across eight sessions and no unifying document; before more simulation, state clearly what is claimed.
+2. OP3 — resource theory of commitment (λ, m(τ), conflict sink from a finite anticipation budget).
+3. External validity: hunt for a public forecasting dataset with feedback lags to test F1 or F6.
 
 Recommendation: consolidation first — it's cheap, it will expose any incoherence among F1–F6 while the details are fresh, and both OP3 and the data hunt will be better aimed afterwards.
 
