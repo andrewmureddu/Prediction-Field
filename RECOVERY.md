@@ -37,8 +37,8 @@ history.**
   `05` (resource theory), `06` (probably OP4 sign origin), and the missing parts of 02/04
 - Experiment write-ups 001–007, 009–015 (verdicts survive in `experiments/INDEX.md`)
 - Simulation scripts 001–015 and all their figures
-- `CLAUDE.md` (session conventions), `README.md` (original), `references/` survey stub,
-  `LICENSE`
+- The original `LICENSE` (the current CC0 file was added when the new repo was created; the original license is unknown)
+- `CLAUDE.md` (session conventions), `README.md` (original), `references/` survey stub
 
 ## Where the missing material probably still exists
 
